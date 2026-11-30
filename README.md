@@ -17,7 +17,7 @@ This repository contains various tools to help with this effort.
 ## Food Data
 
 > [!IMPORTANT]
-> Scraped 4,027 items as of 2026-11-29 05:34:35.
+> Scraped 4,027 items as of 2026-11-30 05:34:32.
 
 ## 50g of Protein
 
@@ -42,16 +42,16 @@ Item | Quantity | Cost (LKR)
 Item | Quantity | Cost (LKR)
 :--- | ---: | ---:
 🍲 Red Dhal | **16.0** g | **4.00** LKR
-🌶️ Green Chillies | **8.0** g | **6.08** LKR
-🍋 Lime | **4.0** g | **7.19** LKR
+🌶️ Green Chillies | **8.0** g | **5.92** LKR
+🍋 Lime | **4.0** g | **6.82** LKR
 🎃 Pumpkin | **40.0** g | **8.32** LKR
 🍚 Red Raw Rice | **73.0** g | **12.56** LKR
+🍆 Brinjal | **40.0** g | **13.71** LKR
 🧅 Big Onion | **40.0** g | **13.96** LKR
-🍆 Brinjal | **40.0** g | **14.06** LKR
 🥥 Coconut | **0.1**  | **15.22** LKR
-🥕 Carrot | **40.0** g | **42.84** LKR
+🥕 Carrot | **40.0** g | **41.60** LKR
 🍲 Lankasoy Regular Soya | **54.0** g | **90.00** LKR
-**TOTAL** |   | **214.22** LKR
+**TOTAL** |   | **212.10** LKR
 
 </div>
 
